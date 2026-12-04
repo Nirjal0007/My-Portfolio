@@ -19,7 +19,7 @@ export const socialLinks: SocialLink[] = [
     id: 'linkedin',
     label: 'LinkedIn',
     value: 'linkedin.com/in/nirjal-acharya-99668383',
-    href: 'https://linkedin.com/in/nirjal-acharya-99668383',
+    href: 'https://linkedin.com/in/nirjal-acharya-996688383',
     icon: 'linkedin',
   },
   {
