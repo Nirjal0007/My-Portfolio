@@ -18,7 +18,7 @@ export const socialLinks: SocialLink[] = [
   {
     id: 'linkedin',
     label: 'LinkedIn',
-    value: 'linkedin.com/in/nirjal-acharya-99668383',
+    value: 'linkedin.com/in/nirjal-acharya-996688383',
     href: 'https://linkedin.com/in/nirjal-acharya-996688383',
     icon: 'linkedin',
   },
@@ -41,6 +41,6 @@ export const socialLinks: SocialLink[] = [
 
 export const navSocialIcons: { id: string; href: string; icon: 'github' | 'linkedin' | 'mail' }[] = [
   { id: 'github', href: 'https://github.com/nirjal0007', icon: 'github' },
-  { id: 'linkedin', href: 'https://linkedin.com/in/nirjal-acharya-99668383', icon: 'linkedin' },
+  { id: 'linkedin', href: 'https://linkedin.com/in/nirjal-acharya-996688383', icon: 'linkedin' },
   { id: 'email', href: 'mailto:acharyanirjal7@gmail.com', icon: 'mail' },
 ]
